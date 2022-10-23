@@ -1,12 +1,10 @@
 # How to acquire camera images
-## Image Data Format
-
+**Image Data Format**
 - TextureFormat.RGBA32
 - width: 1536
 - height: 1404
 
-#### Example
-
+**Example**
 ```csharp
 int width  = 1536;
 int height = 1404;
@@ -20,8 +18,7 @@ var texture = new Texture2D(width, height, TextureFormat.RGBA32, false);
 texture.LoadRawTextureData(data, width * height * 4);
 ```
 
-## References
-
+**References**
 - Lynx/Core/Utils/Scripts/CaptureVideoMng.cs
 
 
