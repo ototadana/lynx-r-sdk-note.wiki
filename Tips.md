@@ -23,17 +23,16 @@ texture.LoadRawTextureData(data, width * height * 4);
 
 
 # How to save camera images as a video file
-
 Use CaptureVideoMng.
 
-## Public methods
+**Public methods**
 
 - RecordVideo
     - Start video capture
 - StopVideo
     - Stop video capture
 
-## Video file format
+**Video file format**
 
 - mp4
 - width: 768
@@ -41,11 +40,11 @@ Use CaptureVideoMng.
 - default frame rate: 25
 - bit rate: 2000000
 
-## Video file path
+**Video file path**
 
 - ".../DCIM/Lynx/ScreenAndVideoShots/video_yyyy-MM-dd_HH-mm-ss.mp4”
 
-## References
+**References**
 
 - Lynx/Core/Utils/Scripts/CaptureVideoMng.cs
 - Lynx/Core/Utils/Scripts/ScreenshotAndVideoUtilities.cs
@@ -56,13 +55,13 @@ Use CaptureVideoMng.
 1. Attach **ScreenCaster** component to any object in the scene.
 2. Access `http://<lynx-ip-address>:8010/` from your PC.
 
-## Streaming video format
+**Streaming video format**
 
 - Motion JPEG (?)
 - width: 512
 - height: 468
 - default frame rate: 25
 
-## References
+**References**
 
 - Lynx/Core/Utils/Scripts/ScreenCaster.cs
