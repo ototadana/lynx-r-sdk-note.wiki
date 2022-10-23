@@ -1,7 +1,6 @@
-# Lynx R-1 SDK
-## Download
+# Download
 - https://portal.lynx-r.com/downloads/
-## Documentation
+# Documentation
 - https://portal.lynx-r.com/documentation/view/1
-## Tips
+# Tips
 - 
